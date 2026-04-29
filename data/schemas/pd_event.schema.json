@@ -1,0 +1,270 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PraemonitusPdEvent",
+  "type": "object",
+  "required": [
+    "event_id",
+    "timestamp",
+    "source_id",
+    "sensor_id",
+    "bay_id",
+    "phase",
+    "detected",
+    "pd_type",
+    "severity_level",
+    "magnitude_index",
+    "pulse_energy",
+    "pulse_width_ns",
+    "phase_angle_deg",
+    "confidence_score",
+    "features",
+    "pattern_classification",
+    "temporal_statistics",
+    "electrical_context",
+    "quality"
+  ],
+  "properties": {
+    "event_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]*$",
+      "minLength": 3
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "source_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]*$",
+      "minLength": 3
+    },
+    "sensor_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]*$",
+      "minLength": 3
+    },
+    "bay_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]*$",
+      "minLength": 3
+    },
+    "asset_hint_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]*$",
+      "minLength": 3
+    },
+    "phase": {
+      "type": "string",
+      "enum": ["A", "B", "C"]
+    },
+    "detected": {
+      "type": "boolean"
+    },
+    "pd_type": {
+      "type": "string",
+      "enum": [
+        "internal_pd",
+        "surface_tracking",
+        "floating_electrode",
+        "electrical_treeing",
+        "cable_insulation",
+        "termination_pd",
+        "bushing_pd",
+        "busbar_insulation",
+        "switchgear_internal"
+      ]
+    },
+    "severity_level": {
+      "type": "string",
+      "enum": ["low", "medium", "high", "critical"]
+    },
+    "magnitude_index": {
+      "type": "number",
+      "minimum": 0.0,
+      "maximum": 1.0
+    },
+    "pulse_energy": {
+      "type": "number",
+      "minimum": 0.0
+    },
+    "pulse_width_ns": {
+      "type": "number",
+      "minimum": 0.0
+    },
+    "phase_angle_deg": {
+      "type": "number",
+      "minimum": 0.0,
+      "maximum": 360.0
+    },
+    "confidence_score": {
+      "type": "number",
+      "minimum": 0.0,
+      "maximum": 1.0
+    },
+    "features": {
+      "type": "object",
+      "required": [
+        "spectral_energy_low_pc",
+        "spectral_energy_medium_mv",
+        "spectral_energy_high_dbm",
+        "transient_density_pulses_per_sec",
+        "entropy_percent",
+        "burst_index",
+        "phase_coherence",
+        "pulse_variability_index"
+      ],
+      "properties": {
+        "spectral_energy_low_pc": {
+          "type": "number",
+          "minimum": 0.0
+        },
+        "spectral_energy_medium_mv": {
+          "type": "number",
+          "minimum": 0.0
+        },
+        "spectral_energy_high_dbm": {
+          "type": "number"
+        },
+        "transient_density_pulses_per_sec": {
+          "type": "number",
+          "minimum": 0.0
+        },
+        "entropy_percent": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 100.0
+        },
+        "burst_index": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0
+        },
+        "phase_coherence": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0
+        },
+        "pulse_variability_index": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0
+        }
+      },
+      "additionalProperties": false
+    },
+    "pattern_classification": {
+      "type": "object",
+      "required": [
+        "pattern_type",
+        "cluster_id",
+        "pattern_class",
+        "pattern_confidence"
+      ],
+      "properties": {
+        "pattern_type": {
+          "type": "string",
+          "minLength": 1
+        },
+        "cluster_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]*$",
+          "minLength": 3
+        },
+        "pattern_class": {
+          "type": "string",
+          "enum": [
+            "insulation_degradation",
+            "early_stage_void",
+            "surface_tracking",
+            "electrical_treeing",
+            "floating_electrode"
+          ]
+        },
+        "pattern_confidence": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0
+        }
+      },
+      "additionalProperties": false
+    },
+    "temporal_statistics": {
+      "type": "object",
+      "required": [
+        "rate_trend",
+        "growth_rate_percent_per_week",
+        "persistence_index",
+        "recurrence_interval_seconds"
+      ],
+      "properties": {
+        "rate_trend": {
+          "type": "string",
+          "enum": ["increasing", "decreasing", "stable"]
+        },
+        "growth_rate_percent_per_week": {
+          "type": "number"
+        },
+        "persistence_index": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0
+        },
+        "recurrence_interval_seconds": {
+          "type": "number",
+          "minimum": 0.0
+        }
+      },
+      "additionalProperties": false
+    },
+    "electrical_context": {
+      "type": "object",
+      "required": [
+        "voltage_level_kv",
+        "load_current_a",
+        "breaker_position",
+        "frequency_deviation_hz"
+      ],
+      "properties": {
+        "voltage_level_kv": {
+          "type": "number",
+          "minimum": 0.0
+        },
+        "load_current_a": {
+          "type": "number",
+          "minimum": 0.0
+        },
+        "breaker_position": {
+          "type": "string",
+          "enum": ["open", "closed"]
+        },
+        "frequency_deviation_hz": {
+          "type": "number"
+        }
+      },
+      "additionalProperties": false
+    },
+    "quality": {
+      "type": "object",
+      "required": [
+        "classification_quality",
+        "late_arrival_seconds",
+        "is_duplicate"
+      ],
+      "properties": {
+        "classification_quality": {
+          "type": "string",
+          "enum": ["trusted", "review", "rejected"]
+        },
+        "late_arrival_seconds": {
+          "type": "number",
+          "minimum": 0.0
+        },
+        "is_duplicate": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

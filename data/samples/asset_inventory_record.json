@@ -1,0 +1,12 @@
+{
+  "asset_id": "TX-01",
+  "asset_class": "transformer",
+  "substation_id": "SUB-01",
+  "bay_id": "BAY-01",
+  "manufacturer": "GridWorks",
+  "model": "TX-5000",
+  "insulation_type": "oil-paper",
+  "installation_year": 2014,
+  "minor_failure_count": 1,
+  "status": "in_service"
+}

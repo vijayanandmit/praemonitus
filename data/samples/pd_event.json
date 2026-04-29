@@ -1,0 +1,50 @@
+{
+  "event_id": "evt-001",
+  "timestamp": "2026-04-29T12:00:00Z",
+  "source_id": "MU-01",
+  "sensor_id": "PD-CH-01",
+  "bay_id": "BAY-01",
+  "asset_hint_id": "TX-01",
+  "phase": "A",
+  "detected": true,
+  "pd_type": "internal_pd",
+  "severity_level": "high",
+  "magnitude_index": 0.82,
+  "pulse_energy": 13.4,
+  "pulse_width_ns": 42.0,
+  "phase_angle_deg": 118.0,
+  "confidence_score": 0.91,
+  "features": {
+    "spectral_energy_low_pc": 125.0,
+    "spectral_energy_medium_mv": 48.4,
+    "spectral_energy_high_dbm": -31.7,
+    "transient_density_pulses_per_sec": 22.0,
+    "entropy_percent": 68.5,
+    "burst_index": 0.74,
+    "phase_coherence": 0.88,
+    "pulse_variability_index": 0.57
+  },
+  "pattern_classification": {
+    "pattern_type": "cluster_centroid",
+    "cluster_id": "cluster-17",
+    "pattern_class": "insulation_degradation",
+    "pattern_confidence": 0.86
+  },
+  "temporal_statistics": {
+    "rate_trend": "increasing",
+    "growth_rate_percent_per_week": 9.5,
+    "persistence_index": 0.79,
+    "recurrence_interval_seconds": 2.8
+  },
+  "electrical_context": {
+    "voltage_level_kv": 132.0,
+    "load_current_a": 418.0,
+    "breaker_position": "closed",
+    "frequency_deviation_hz": 0.03
+  },
+  "quality": {
+    "classification_quality": "trusted",
+    "late_arrival_seconds": 0.0,
+    "is_duplicate": false
+  }
+}

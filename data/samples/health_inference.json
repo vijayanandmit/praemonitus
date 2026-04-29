@@ -1,0 +1,11 @@
+{
+  "asset_id": "TX-01",
+  "health_index": 51,
+  "risk_level": "warning",
+  "degradation_state": "warning",
+  "confidence_score": 0.6,
+  "prediction_basis": "insufficient_history",
+  "remaining_useful_life_days": null,
+  "failure_probability": null,
+  "explanation": "Deterministic PoC scoring from elevated average PD magnitude with no historical life model."
+}

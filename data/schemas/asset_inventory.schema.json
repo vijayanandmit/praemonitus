@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PraemonitusAssetInventoryRecord",
+  "type": "object",
+  "required": [
+    "asset_id",
+    "asset_class",
+    "substation_id",
+    "bay_id",
+    "manufacturer",
+    "model",
+    "insulation_type",
+    "installation_year",
+    "minor_failure_count",
+    "status"
+  ],
+  "properties": {
+    "asset_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]*$",
+      "minLength": 3
+    },
+    "asset_class": {
+      "type": "string",
+      "enum": [
+        "transformer",
+        "switchgear",
+        "cable",
+        "breaker",
+        "bushing",
+        "termination",
+        "busbar"
+      ]
+    },
+    "substation_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]*$",
+      "minLength": 3
+    },
+    "bay_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]*$",
+      "minLength": 3
+    },
+    "manufacturer": {
+      "type": "string",
+      "minLength": 1
+    },
+    "model": {
+      "type": "string",
+      "minLength": 1
+    },
+    "insulation_type": {
+      "type": "string",
+      "minLength": 1
+    },
+    "installation_year": {
+      "type": "integer",
+      "minimum": 1950,
+      "maximum": 2100
+    },
+    "minor_failure_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "status": {
+      "type": "string",
+      "enum": ["in_service", "maintenance", "retired"]
+    }
+  },
+  "additionalProperties": false
+}

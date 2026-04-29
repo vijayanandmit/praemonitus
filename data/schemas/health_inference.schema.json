@@ -1,0 +1,97 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PraemonitusHealthInference",
+  "type": "object",
+  "required": [
+    "asset_id",
+    "health_index",
+    "risk_level",
+    "degradation_state",
+    "confidence_score",
+    "prediction_basis",
+    "remaining_useful_life_days",
+    "failure_probability",
+    "explanation"
+  ],
+  "properties": {
+    "asset_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]*$",
+      "minLength": 3
+    },
+    "health_index": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 100
+    },
+    "risk_level": {
+      "type": "string",
+      "enum": ["healthy", "watch", "warning", "critical"]
+    },
+    "degradation_state": {
+      "type": "string",
+      "enum": ["healthy", "watch", "warning", "critical"]
+    },
+    "confidence_score": {
+      "type": "number",
+      "minimum": 0.0,
+      "maximum": 1.0
+    },
+    "prediction_basis": {
+      "type": "string",
+      "enum": ["deterministic_stub", "historical_model", "insufficient_history"]
+    },
+    "remaining_useful_life_days": {
+      "type": ["integer", "null"],
+      "minimum": 0
+    },
+    "failure_probability": {
+      "type": ["object", "null"],
+      "required": ["6_months", "2_years", "10_years"],
+      "properties": {
+        "6_months": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0
+        },
+        "2_years": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0
+        },
+        "10_years": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0
+        }
+      },
+      "additionalProperties": false
+    },
+    "explanation": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "prediction_basis": {
+            "const": "insufficient_history"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "remaining_useful_life_days": {
+            "type": "null"
+          },
+          "failure_probability": {
+            "type": "null"
+          }
+        }
+      }
+    }
+  ],
+  "additionalProperties": false
+}

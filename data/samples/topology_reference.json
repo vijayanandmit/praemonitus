@@ -1,0 +1,16 @@
+{
+  "measurement_points": {
+    "MU-01": {
+      "substation_id": "SUB-01",
+      "bay_id": "BAY-01",
+      "measurement_type": "pd_sensor",
+      "candidate_assets": ["TX-01"]
+    },
+    "MU-02": {
+      "substation_id": "SUB-01",
+      "bay_id": "BAY-02",
+      "measurement_type": "pd_sensor",
+      "candidate_assets": ["CB-02", "BUSH-02"]
+    }
+  }
+}
