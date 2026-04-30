@@ -1,0 +1,602 @@
+[
+  {
+    "event_id": "evt-sim-001",
+    "timestamp": "2026-04-29T12:00:00Z",
+    "source_id": "MU-01",
+    "sensor_id": "PD-CH-01",
+    "bay_id": "BAY-01",
+    "asset_hint_id": "TX-01",
+    "phase": "A",
+    "detected": true,
+    "pd_type": "internal_pd",
+    "severity_level": "high",
+    "magnitude_index": 0.78,
+    "pulse_energy": 12.9,
+    "pulse_width_ns": 41.0,
+    "phase_angle_deg": 116.5,
+    "confidence_score": 0.9,
+    "features": {
+      "spectral_energy_low_pc": 121.0,
+      "spectral_energy_medium_mv": 46.8,
+      "spectral_energy_high_dbm": -32.4,
+      "transient_density_pulses_per_sec": 20.6,
+      "entropy_percent": 66.4,
+      "burst_index": 0.71,
+      "phase_coherence": 0.87,
+      "pulse_variability_index": 0.55
+    },
+    "pattern_classification": {
+      "pattern_type": "cluster_centroid",
+      "cluster_id": "cluster-17",
+      "pattern_class": "insulation_degradation",
+      "pattern_confidence": 0.85
+    },
+    "temporal_statistics": {
+      "rate_trend": "increasing",
+      "growth_rate_percent_per_week": 8.8,
+      "persistence_index": 0.76,
+      "recurrence_interval_seconds": 3.1
+    },
+    "electrical_context": {
+      "voltage_level_kv": 132.0,
+      "load_current_a": 406.0,
+      "breaker_position": "closed",
+      "frequency_deviation_hz": 0.02
+    },
+    "quality": {
+      "classification_quality": "trusted",
+      "late_arrival_seconds": 0.0,
+      "is_duplicate": false
+    }
+  },
+  {
+    "event_id": "evt-sim-002",
+    "timestamp": "2026-04-29T12:04:00Z",
+    "source_id": "MU-01",
+    "sensor_id": "PD-CH-01",
+    "bay_id": "BAY-01",
+    "asset_hint_id": "TX-01",
+    "phase": "A",
+    "detected": true,
+    "pd_type": "internal_pd",
+    "severity_level": "high",
+    "magnitude_index": 0.82,
+    "pulse_energy": 13.7,
+    "pulse_width_ns": 42.6,
+    "phase_angle_deg": 118.0,
+    "confidence_score": 0.91,
+    "features": {
+      "spectral_energy_low_pc": 126.0,
+      "spectral_energy_medium_mv": 48.7,
+      "spectral_energy_high_dbm": -31.5,
+      "transient_density_pulses_per_sec": 22.4,
+      "entropy_percent": 68.9,
+      "burst_index": 0.75,
+      "phase_coherence": 0.89,
+      "pulse_variability_index": 0.58
+    },
+    "pattern_classification": {
+      "pattern_type": "cluster_centroid",
+      "cluster_id": "cluster-17",
+      "pattern_class": "insulation_degradation",
+      "pattern_confidence": 0.87
+    },
+    "temporal_statistics": {
+      "rate_trend": "increasing",
+      "growth_rate_percent_per_week": 9.6,
+      "persistence_index": 0.8,
+      "recurrence_interval_seconds": 2.7
+    },
+    "electrical_context": {
+      "voltage_level_kv": 132.0,
+      "load_current_a": 418.0,
+      "breaker_position": "closed",
+      "frequency_deviation_hz": 0.03
+    },
+    "quality": {
+      "classification_quality": "trusted",
+      "late_arrival_seconds": 0.0,
+      "is_duplicate": false
+    }
+  },
+  {
+    "event_id": "evt-sim-003",
+    "timestamp": "2026-04-29T12:08:00Z",
+    "source_id": "MU-01",
+    "sensor_id": "PD-CH-01",
+    "bay_id": "BAY-01",
+    "asset_hint_id": "TX-01",
+    "phase": "B",
+    "detected": true,
+    "pd_type": "electrical_treeing",
+    "severity_level": "high",
+    "magnitude_index": 0.85,
+    "pulse_energy": 15.1,
+    "pulse_width_ns": 45.4,
+    "phase_angle_deg": 241.5,
+    "confidence_score": 0.88,
+    "features": {
+      "spectral_energy_low_pc": 137.0,
+      "spectral_energy_medium_mv": 52.1,
+      "spectral_energy_high_dbm": -30.2,
+      "transient_density_pulses_per_sec": 24.3,
+      "entropy_percent": 72.0,
+      "burst_index": 0.78,
+      "phase_coherence": 0.84,
+      "pulse_variability_index": 0.64
+    },
+    "pattern_classification": {
+      "pattern_type": "phase_resolved_cluster",
+      "cluster_id": "cluster-21",
+      "pattern_class": "electrical_treeing",
+      "pattern_confidence": 0.83
+    },
+    "temporal_statistics": {
+      "rate_trend": "increasing",
+      "growth_rate_percent_per_week": 10.8,
+      "persistence_index": 0.82,
+      "recurrence_interval_seconds": 2.4
+    },
+    "electrical_context": {
+      "voltage_level_kv": 132.0,
+      "load_current_a": 432.0,
+      "breaker_position": "closed",
+      "frequency_deviation_hz": 0.04
+    },
+    "quality": {
+      "classification_quality": "trusted",
+      "late_arrival_seconds": 1.2,
+      "is_duplicate": false
+    }
+  },
+  {
+    "event_id": "evt-sim-004",
+    "timestamp": "2026-04-29T12:12:00Z",
+    "source_id": "MU-01",
+    "sensor_id": "PD-CH-01",
+    "bay_id": "BAY-01",
+    "asset_hint_id": "TX-01",
+    "phase": "B",
+    "detected": true,
+    "pd_type": "electrical_treeing",
+    "severity_level": "critical",
+    "magnitude_index": 0.91,
+    "pulse_energy": 18.3,
+    "pulse_width_ns": 51.2,
+    "phase_angle_deg": 244.0,
+    "confidence_score": 0.86,
+    "features": {
+      "spectral_energy_low_pc": 148.5,
+      "spectral_energy_medium_mv": 57.4,
+      "spectral_energy_high_dbm": -28.9,
+      "transient_density_pulses_per_sec": 29.0,
+      "entropy_percent": 77.8,
+      "burst_index": 0.86,
+      "phase_coherence": 0.81,
+      "pulse_variability_index": 0.71
+    },
+    "pattern_classification": {
+      "pattern_type": "phase_resolved_cluster",
+      "cluster_id": "cluster-21",
+      "pattern_class": "electrical_treeing",
+      "pattern_confidence": 0.81
+    },
+    "temporal_statistics": {
+      "rate_trend": "increasing",
+      "growth_rate_percent_per_week": 13.4,
+      "persistence_index": 0.88,
+      "recurrence_interval_seconds": 1.9
+    },
+    "electrical_context": {
+      "voltage_level_kv": 132.0,
+      "load_current_a": 445.0,
+      "breaker_position": "closed",
+      "frequency_deviation_hz": 0.05
+    },
+    "quality": {
+      "classification_quality": "review",
+      "late_arrival_seconds": 2.5,
+      "is_duplicate": false
+    }
+  },
+  {
+    "event_id": "evt-sim-005",
+    "timestamp": "2026-04-29T12:16:00Z",
+    "source_id": "MU-01",
+    "sensor_id": "PD-CH-01",
+    "bay_id": "BAY-01",
+    "asset_hint_id": "TX-01",
+    "phase": "C",
+    "detected": true,
+    "pd_type": "internal_pd",
+    "severity_level": "high",
+    "magnitude_index": 0.79,
+    "pulse_energy": 13.1,
+    "pulse_width_ns": 40.7,
+    "phase_angle_deg": 354.0,
+    "confidence_score": 0.89,
+    "features": {
+      "spectral_energy_low_pc": 123.6,
+      "spectral_energy_medium_mv": 47.1,
+      "spectral_energy_high_dbm": -32.0,
+      "transient_density_pulses_per_sec": 21.1,
+      "entropy_percent": 67.2,
+      "burst_index": 0.72,
+      "phase_coherence": 0.86,
+      "pulse_variability_index": 0.56
+    },
+    "pattern_classification": {
+      "pattern_type": "cluster_centroid",
+      "cluster_id": "cluster-17",
+      "pattern_class": "insulation_degradation",
+      "pattern_confidence": 0.84
+    },
+    "temporal_statistics": {
+      "rate_trend": "increasing",
+      "growth_rate_percent_per_week": 8.9,
+      "persistence_index": 0.77,
+      "recurrence_interval_seconds": 3.0
+    },
+    "electrical_context": {
+      "voltage_level_kv": 132.0,
+      "load_current_a": 423.0,
+      "breaker_position": "closed",
+      "frequency_deviation_hz": 0.03
+    },
+    "quality": {
+      "classification_quality": "trusted",
+      "late_arrival_seconds": 0.0,
+      "is_duplicate": false
+    }
+  },
+  {
+    "event_id": "evt-sim-006",
+    "timestamp": "2026-04-29T12:20:00Z",
+    "source_id": "MU-01",
+    "sensor_id": "PD-CH-01",
+    "bay_id": "BAY-01",
+    "asset_hint_id": "TX-01",
+    "phase": "A",
+    "detected": true,
+    "pd_type": "internal_pd",
+    "severity_level": "critical",
+    "magnitude_index": 0.93,
+    "pulse_energy": 19.0,
+    "pulse_width_ns": 54.8,
+    "phase_angle_deg": 120.4,
+    "confidence_score": 0.87,
+    "features": {
+      "spectral_energy_low_pc": 151.2,
+      "spectral_energy_medium_mv": 59.0,
+      "spectral_energy_high_dbm": -28.4,
+      "transient_density_pulses_per_sec": 31.2,
+      "entropy_percent": 79.4,
+      "burst_index": 0.89,
+      "phase_coherence": 0.83,
+      "pulse_variability_index": 0.73
+    },
+    "pattern_classification": {
+      "pattern_type": "cluster_centroid",
+      "cluster_id": "cluster-17",
+      "pattern_class": "insulation_degradation",
+      "pattern_confidence": 0.82
+    },
+    "temporal_statistics": {
+      "rate_trend": "increasing",
+      "growth_rate_percent_per_week": 14.2,
+      "persistence_index": 0.91,
+      "recurrence_interval_seconds": 1.6
+    },
+    "electrical_context": {
+      "voltage_level_kv": 132.0,
+      "load_current_a": 452.0,
+      "breaker_position": "closed",
+      "frequency_deviation_hz": 0.06
+    },
+    "quality": {
+      "classification_quality": "review",
+      "late_arrival_seconds": 3.1,
+      "is_duplicate": false
+    }
+  },
+  {
+    "event_id": "evt-sim-007",
+    "timestamp": "2026-04-29T12:02:00Z",
+    "source_id": "MU-02",
+    "sensor_id": "PD-CH-02",
+    "bay_id": "BAY-02",
+    "asset_hint_id": "BUSH-02",
+    "phase": "A",
+    "detected": true,
+    "pd_type": "bushing_pd",
+    "severity_level": "medium",
+    "magnitude_index": 0.49,
+    "pulse_energy": 6.2,
+    "pulse_width_ns": 30.4,
+    "phase_angle_deg": 94.0,
+    "confidence_score": 0.82,
+    "features": {
+      "spectral_energy_low_pc": 74.5,
+      "spectral_energy_medium_mv": 28.3,
+      "spectral_energy_high_dbm": -39.6,
+      "transient_density_pulses_per_sec": 9.8,
+      "entropy_percent": 51.4,
+      "burst_index": 0.43,
+      "phase_coherence": 0.74,
+      "pulse_variability_index": 0.39
+    },
+    "pattern_classification": {
+      "pattern_type": "cluster_centroid",
+      "cluster_id": "cluster-08",
+      "pattern_class": "early_stage_void",
+      "pattern_confidence": 0.78
+    },
+    "temporal_statistics": {
+      "rate_trend": "stable",
+      "growth_rate_percent_per_week": 1.6,
+      "persistence_index": 0.46,
+      "recurrence_interval_seconds": 8.8
+    },
+    "electrical_context": {
+      "voltage_level_kv": 33.0,
+      "load_current_a": 182.0,
+      "breaker_position": "closed",
+      "frequency_deviation_hz": 0.01
+    },
+    "quality": {
+      "classification_quality": "trusted",
+      "late_arrival_seconds": 0.4,
+      "is_duplicate": false
+    }
+  },
+  {
+    "event_id": "evt-sim-008",
+    "timestamp": "2026-04-29T12:07:00Z",
+    "source_id": "MU-02",
+    "sensor_id": "PD-CH-02",
+    "bay_id": "BAY-02",
+    "asset_hint_id": "BUSH-02",
+    "phase": "B",
+    "detected": true,
+    "pd_type": "bushing_pd",
+    "severity_level": "medium",
+    "magnitude_index": 0.54,
+    "pulse_energy": 7.1,
+    "pulse_width_ns": 32.0,
+    "phase_angle_deg": 214.5,
+    "confidence_score": 0.83,
+    "features": {
+      "spectral_energy_low_pc": 80.2,
+      "spectral_energy_medium_mv": 31.6,
+      "spectral_energy_high_dbm": -38.2,
+      "transient_density_pulses_per_sec": 11.4,
+      "entropy_percent": 54.9,
+      "burst_index": 0.49,
+      "phase_coherence": 0.76,
+      "pulse_variability_index": 0.42
+    },
+    "pattern_classification": {
+      "pattern_type": "cluster_centroid",
+      "cluster_id": "cluster-08",
+      "pattern_class": "early_stage_void",
+      "pattern_confidence": 0.79
+    },
+    "temporal_statistics": {
+      "rate_trend": "increasing",
+      "growth_rate_percent_per_week": 3.4,
+      "persistence_index": 0.52,
+      "recurrence_interval_seconds": 7.2
+    },
+    "electrical_context": {
+      "voltage_level_kv": 33.0,
+      "load_current_a": 191.0,
+      "breaker_position": "closed",
+      "frequency_deviation_hz": 0.02
+    },
+    "quality": {
+      "classification_quality": "trusted",
+      "late_arrival_seconds": 0.0,
+      "is_duplicate": false
+    }
+  },
+  {
+    "event_id": "evt-sim-009",
+    "timestamp": "2026-04-29T12:11:00Z",
+    "source_id": "MU-02",
+    "sensor_id": "PD-CH-02",
+    "bay_id": "BAY-02",
+    "asset_hint_id": "CB-02",
+    "phase": "B",
+    "detected": true,
+    "pd_type": "switchgear_internal",
+    "severity_level": "medium",
+    "magnitude_index": 0.57,
+    "pulse_energy": 7.9,
+    "pulse_width_ns": 33.7,
+    "phase_angle_deg": 226.0,
+    "confidence_score": 0.79,
+    "features": {
+      "spectral_energy_low_pc": 86.0,
+      "spectral_energy_medium_mv": 34.8,
+      "spectral_energy_high_dbm": -37.5,
+      "transient_density_pulses_per_sec": 12.9,
+      "entropy_percent": 58.2,
+      "burst_index": 0.52,
+      "phase_coherence": 0.69,
+      "pulse_variability_index": 0.47
+    },
+    "pattern_classification": {
+      "pattern_type": "phase_resolved_cluster",
+      "cluster_id": "cluster-11",
+      "pattern_class": "floating_electrode",
+      "pattern_confidence": 0.73
+    },
+    "temporal_statistics": {
+      "rate_trend": "stable",
+      "growth_rate_percent_per_week": 1.1,
+      "persistence_index": 0.5,
+      "recurrence_interval_seconds": 7.8
+    },
+    "electrical_context": {
+      "voltage_level_kv": 33.0,
+      "load_current_a": 203.0,
+      "breaker_position": "closed",
+      "frequency_deviation_hz": 0.02
+    },
+    "quality": {
+      "classification_quality": "review",
+      "late_arrival_seconds": 1.6,
+      "is_duplicate": false
+    }
+  },
+  {
+    "event_id": "evt-sim-010",
+    "timestamp": "2026-04-29T12:15:00Z",
+    "source_id": "MU-02",
+    "sensor_id": "PD-CH-02",
+    "bay_id": "BAY-02",
+    "asset_hint_id": "BUSH-02",
+    "phase": "C",
+    "detected": true,
+    "pd_type": "surface_tracking",
+    "severity_level": "high",
+    "magnitude_index": 0.66,
+    "pulse_energy": 9.8,
+    "pulse_width_ns": 36.5,
+    "phase_angle_deg": 333.5,
+    "confidence_score": 0.81,
+    "features": {
+      "spectral_energy_low_pc": 98.5,
+      "spectral_energy_medium_mv": 39.6,
+      "spectral_energy_high_dbm": -35.4,
+      "transient_density_pulses_per_sec": 16.8,
+      "entropy_percent": 63.1,
+      "burst_index": 0.62,
+      "phase_coherence": 0.72,
+      "pulse_variability_index": 0.53
+    },
+    "pattern_classification": {
+      "pattern_type": "phase_resolved_cluster",
+      "cluster_id": "cluster-12",
+      "pattern_class": "surface_tracking",
+      "pattern_confidence": 0.76
+    },
+    "temporal_statistics": {
+      "rate_trend": "increasing",
+      "growth_rate_percent_per_week": 5.2,
+      "persistence_index": 0.61,
+      "recurrence_interval_seconds": 5.4
+    },
+    "electrical_context": {
+      "voltage_level_kv": 33.0,
+      "load_current_a": 218.0,
+      "breaker_position": "closed",
+      "frequency_deviation_hz": 0.03
+    },
+    "quality": {
+      "classification_quality": "trusted",
+      "late_arrival_seconds": 0.8,
+      "is_duplicate": false
+    }
+  },
+  {
+    "event_id": "evt-sim-011",
+    "timestamp": "2026-04-29T12:19:00Z",
+    "source_id": "MU-02",
+    "sensor_id": "PD-CH-02",
+    "bay_id": "BAY-02",
+    "asset_hint_id": "BUSH-02",
+    "phase": "A",
+    "detected": true,
+    "pd_type": "surface_tracking",
+    "severity_level": "high",
+    "magnitude_index": 0.69,
+    "pulse_energy": 10.6,
+    "pulse_width_ns": 38.1,
+    "phase_angle_deg": 101.0,
+    "confidence_score": 0.8,
+    "features": {
+      "spectral_energy_low_pc": 103.6,
+      "spectral_energy_medium_mv": 41.1,
+      "spectral_energy_high_dbm": -34.7,
+      "transient_density_pulses_per_sec": 18.0,
+      "entropy_percent": 65.8,
+      "burst_index": 0.65,
+      "phase_coherence": 0.71,
+      "pulse_variability_index": 0.56
+    },
+    "pattern_classification": {
+      "pattern_type": "phase_resolved_cluster",
+      "cluster_id": "cluster-12",
+      "pattern_class": "surface_tracking",
+      "pattern_confidence": 0.75
+    },
+    "temporal_statistics": {
+      "rate_trend": "increasing",
+      "growth_rate_percent_per_week": 5.9,
+      "persistence_index": 0.64,
+      "recurrence_interval_seconds": 4.9
+    },
+    "electrical_context": {
+      "voltage_level_kv": 33.0,
+      "load_current_a": 224.0,
+      "breaker_position": "closed",
+      "frequency_deviation_hz": 0.03
+    },
+    "quality": {
+      "classification_quality": "trusted",
+      "late_arrival_seconds": 0.2,
+      "is_duplicate": false
+    }
+  },
+  {
+    "event_id": "evt-sim-012",
+    "timestamp": "2026-04-29T12:23:00Z",
+    "source_id": "MU-02",
+    "sensor_id": "PD-CH-02",
+    "bay_id": "BAY-02",
+    "asset_hint_id": "BUSH-02",
+    "phase": "C",
+    "detected": true,
+    "pd_type": "surface_tracking",
+    "severity_level": "high",
+    "magnitude_index": 0.72,
+    "pulse_energy": 11.4,
+    "pulse_width_ns": 39.8,
+    "phase_angle_deg": 336.0,
+    "confidence_score": 0.78,
+    "features": {
+      "spectral_energy_low_pc": 108.4,
+      "spectral_energy_medium_mv": 43.7,
+      "spectral_energy_high_dbm": -33.6,
+      "transient_density_pulses_per_sec": 19.5,
+      "entropy_percent": 68.0,
+      "burst_index": 0.68,
+      "phase_coherence": 0.7,
+      "pulse_variability_index": 0.6
+    },
+    "pattern_classification": {
+      "pattern_type": "phase_resolved_cluster",
+      "cluster_id": "cluster-12",
+      "pattern_class": "surface_tracking",
+      "pattern_confidence": 0.74
+    },
+    "temporal_statistics": {
+      "rate_trend": "increasing",
+      "growth_rate_percent_per_week": 6.6,
+      "persistence_index": 0.68,
+      "recurrence_interval_seconds": 4.2
+    },
+    "electrical_context": {
+      "voltage_level_kv": 33.0,
+      "load_current_a": 231.0,
+      "breaker_position": "closed",
+      "frequency_deviation_hz": 0.04
+    },
+    "quality": {
+      "classification_quality": "review",
+      "late_arrival_seconds": 2.1,
+      "is_duplicate": false
+    }
+  }
+]
