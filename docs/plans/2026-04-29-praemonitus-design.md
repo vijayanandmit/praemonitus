@@ -47,9 +47,9 @@ The PoC is organized as a simple pipeline:
 2. `mapping`
    Resolve incoming PD evidence to candidate assets with confidence and explanation metadata.
 3. `profiling`
-   Aggregate PD observations into rolling per-asset summaries.
+   Aggregate PD observations into rolling per-asset summaries, with recency derived from event timestamps rather than caller order.
 4. `degradation`
-   Convert historical PD profile trends plus asset attributes into a degradation state.
+   Convert historical PD profile trends plus asset attributes into a degradation state, including asset-age logic derived from the runtime current year rather than a fixed reference year.
 5. `inference`
    Produce health index, risk band, and conditional RUL/failure probability outputs.
 6. `reporting`
@@ -85,6 +85,10 @@ RUL and failure probability must be optional outputs gated by data sufficiency r
 
 Every major stage should be able to emit confidence and explanation metadata, especially mapping and inference.
 
+### 5. Time-aware deterministic behavior
+
+Even in the deterministic PoC, time-derived fields should come from event timestamps and runtime dates, not from list ordering or hardcoded calendar constants.
+
 ## Open Assumptions
 
 - PD events will need additional source and location identifiers beyond the current draft.
@@ -95,4 +99,3 @@ Every major stage should be able to emit confidence and explanation metadata, es
 ## Approval Outcome
 
 The approved path is to create a repository that is immediately useful for specification hardening and PoC development, without pretending the unresolved analytics are production-ready.
-

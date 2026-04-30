@@ -1,13 +1,17 @@
 from __future__ import annotations
 
+from datetime import datetime
+from datetime import timezone
+
 
 def _clip(value: float, minimum: float = 0.0, maximum: float = 1.0) -> float:
     return max(minimum, min(maximum, value))
 
 
 def infer_degradation_state(profile: dict, asset_record: dict) -> dict:
-    installation_year = asset_record.get("installation_year", 2026)
-    asset_age_years = max(0, 2026 - installation_year)
+    current_year = datetime.now(timezone.utc).year
+    installation_year = asset_record.get("installation_year", current_year)
+    asset_age_years = max(0, current_year - installation_year)
     age_factor = _clip(asset_age_years / 40)
     failure_factor = _clip(asset_record.get("minor_failure_count", 0) / 5)
     transient_factor = _clip(

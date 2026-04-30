@@ -1,8 +1,17 @@
 from __future__ import annotations
 
+from datetime import datetime
+
 
 def _average(values: list[float]) -> float:
     return sum(values) / len(values) if values else 0.0
+
+
+def _event_timestamp(event: dict) -> datetime:
+    timestamp = event.get("timestamp")
+    if not timestamp:
+        return datetime.min
+    return datetime.fromisoformat(timestamp.replace("Z", "+00:00"))
 
 
 def build_asset_profile(asset_id: str, mapped_events: list[dict]) -> dict:
@@ -27,7 +36,7 @@ def build_asset_profile(asset_id: str, mapped_events: list[dict]) -> dict:
     event_confidences = [event.get("confidence_score", 0.0) for event in event_payloads]
     mapping_confidences = [entry.get("mapping_confidence", 0.0) for entry in mapped_events]
 
-    latest_event = event_payloads[-1] if event_payloads else {}
+    latest_event = max(event_payloads, key=_event_timestamp) if event_payloads else {}
     avg_magnitude = round(_average(magnitudes), 3)
     avg_burst = round(_average(burst_indexes), 3)
     avg_transient_density = round(_average(transient_densities), 3)
