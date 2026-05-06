@@ -1,0 +1,38 @@
+[
+  {
+    "asset_id": "TX-01",
+    "asset_class": "transformer",
+    "substation_id": "SUB-01",
+    "bay_id": "BAY-01",
+    "manufacturer": "GridWorks",
+    "model": "TX-5000",
+    "insulation_type": "oil-paper",
+    "installation_year": 2014,
+    "minor_failure_count": 1,
+    "status": "in_service"
+  },
+  {
+    "asset_id": "BUSH-02",
+    "asset_class": "bushing",
+    "substation_id": "SUB-01",
+    "bay_id": "BAY-02",
+    "manufacturer": "GridWorks",
+    "model": "BUSH-132-A",
+    "insulation_type": "oil-paper",
+    "installation_year": 2018,
+    "minor_failure_count": 0,
+    "status": "in_service"
+  },
+  {
+    "asset_id": "CB-02",
+    "asset_class": "breaker",
+    "substation_id": "SUB-01",
+    "bay_id": "BAY-02",
+    "manufacturer": "GridWorks",
+    "model": "CB-VAC-33",
+    "insulation_type": "vacuum-epoxy",
+    "installation_year": 2020,
+    "minor_failure_count": 0,
+    "status": "in_service"
+  }
+]
